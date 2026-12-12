@@ -119,6 +119,8 @@ This list covers public Actors with significant production usage. Run counts are
 
 ## E-commerce
 
+- [Shopify App Store Intel](https://apify.com/derko/shopify-app-store-intel) by `derko` — Shopify App Store profiles + merchant review VOC
+
 - [Amazon Product Scraper](https://apify.com/junglee/Amazon-crawler) by `junglee` — 1.8M runs
 - [E-commerce Scraping Tool](https://apify.com/apify/e-commerce-scraping-tool) by `apify` — 775k runs
 
@@ -129,15 +131,21 @@ This list covers public Actors with significant production usage. Run counts are
 
 ## Jobs
 
+- [ATS Jobs API](https://apify.com/derko/ats-jobs-api) by `derko` — Multi-ATS hiring signals (Greenhouse/Lever/Ashby/Workday+) with onlyNew deltas
+
 - [Indeed Scraper](https://apify.com/misceres/indeed-scraper) by `misceres` — 1.5M runs
 - [🚀 Indeed jobs scraper [PPR]](https://apify.com/borderline/indeed-scraper) by `borderline` — 593k runs
 - [Career Site Job Listing API](https://apify.com/fantastic-jobs/career-site-job-listing-api) by `fantastic-jobs` — 498k runs
 
 ## Lead Generation
 
+- [Shopify Store Leads Signals](https://apify.com/derko/shopify-store-leads-signals) by `derko` — Live Shopify tech-stack enrichment, leadScore, outreachHooks
+
 - [Contact Details Scraper](https://apify.com/vdrmota/contact-info-scraper) by `vdrmota` — 12.2M runs
 - [Skip Trace](https://apify.com/one-api/skip-trace) by `one-api` — 3.3M runs
 - [✨Leads Finder - $1.5/1k leads with Emails [Apollo Alternative]](https://apify.com/code_crafter/leads-finder) by `code_crafter` — 947k runs
+- [Google Play Reviews Intel](https://apify.com/derko/google-play-reviews-intel) by `derko` — Play reviews with VOC/churn tags + onlyNew
+- [App Store Reviews Intel](https://apify.com/derko/appstore-reviews-intel) by `derko` — iOS App Store reviews with multi-country VOC tags
 
 ## Email & Productivity
 
